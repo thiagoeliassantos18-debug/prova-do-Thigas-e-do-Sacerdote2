@@ -1,0 +1,41 @@
+body {
+    background-image: url("shrek.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQi6SiCiQt-5qDkKc3KQRtYpv9Xou2HzQNDcglGD2lJA&s=10");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+
+header, footer {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 15px;
+}
+
+h1 {
+    color: lightgreen;
+}
+
+main {
+    margin: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    background: rgba(0, 0, 0, 0.8);
+    max-width: 400px;
+    margin: 12px auto;
+    padding: 5px;
+    border-radius: 10px;
+}
